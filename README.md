@@ -180,3 +180,17 @@ The objective of CineAI is to demonstrate how machine learning and recommendatio
 **Project:** CineAI – Mood-Based Movie Recommendation System  
 **Degree Program:** BS Computer Science  
 **Semester:** 6th Semester
+
+---
+
+## Copyright Notice
+
+Copyright © 2026 Manahil Tanveer, Muhammad Ayaan Khan, and Marium Kashif. All rights reserved.
+
+This repository contains original project code, documentation, notebooks, and other materials developed collaboratively for **CineAI – Mood-Based Movie Recommendation System**.
+
+This repository is publicly available for viewing and academic evaluation and is not released under an open-source license. Except for the permissions granted under GitHub's Terms of Service to view and fork public repositories through GitHub, no permission is granted to reproduce, redistribute, modify, or use the original project materials without prior written permission from the respective copyright owners, except where permitted by applicable law.
+
+Third-party libraries, datasets, media, and other externally sourced materials remain subject to their respective owners' copyrights and licenses.
+
+**Project Repository:** https://github.com/ManahilTanveer/CineAI-Movie-Recommendation-System
