@@ -173,7 +173,7 @@ Run the seven notebooks in numerical order, beginning with data preprocessing an
 
 ## Project Objective
 
-The objective of CineAI is to demonstrate how machine learning and recommendation techniques can improve movie discovery through mood-aware, goal-based, and personalized recommendations.
+The objective of CineAI is to demonstrate how machine learning and recommendation techniques can improve movie discovery through mood-aware, goal-based, and personalized recommendations
 
 ---
 
@@ -194,3 +194,5 @@ This repository is publicly available for viewing and academic evaluation and is
 Third-party libraries, datasets, media, and other externally sourced materials remain subject to their respective owners' copyrights and licenses.
 
 **Project Repository:** https://github.com/ManahilTanveer/CineAI-Movie-Recommendation-System
+
+
