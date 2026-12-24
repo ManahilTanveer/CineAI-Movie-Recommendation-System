@@ -173,7 +173,7 @@ Run the seven notebooks in numerical order, beginning with data preprocessing an
 
 ## Project Objective
 
-The objective of CineAI is to demonstrate how machine learning and recommendation techniques can improve movie discovery through mood-aware, goal-based, and personalized recommendations.
+The objective of CineAI is to demonstrate how machine learning and recommendation techniques can improve movie discovery through mood-aware, goal-based, and personalized recommendations
 
 ---
 
